@@ -9,5 +9,6 @@ eureka:
   client:
     serviceUrl:
       defaultZone: http://localhost:8761/eureka
+    enabled: false
   instance:
     prefer-ip-address: true
